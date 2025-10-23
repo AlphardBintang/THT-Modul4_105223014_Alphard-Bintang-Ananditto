@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  border-radius: 18px;
+  padding: 2rem;
+  width: 360px;
+  color: #fff;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+}
+
+.profile-img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  border: 3px solid #4fc3f7;
+  margin-bottom: 1rem;
+  object-fit: cover;
+}
+
+h2 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+h4 {
+  margin: 0.3rem 0 1rem;
+  color: #aad3ff;
+  font-weight: 400;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.social-icons a {
+  font-size: 1.5rem;
+  transition: all 0.3s ease;
+  color: #ddd;
+}
+
+.social-icons a.linkedin:hover { color: #0a66c2; }
+.social-icons a.github:hover { color: #000; }
+.social-icons a.gmail:hover { color: #d44638; }
+
+/* Tentang Saya */
+.about h3 {
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+.about p {
+  color: #d9e6f2;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* Tombol */
+.buttons {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+.btn {
+  padding: 0.6rem 1.3rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+.btn.primary {
+  background: #4fc3f7;
+  color: #0a0a0a;
+}
+.btn.primary:hover {
+  background: #29b6f6;
+}
+.btn.secondary {
+  border: 2px solid #4fc3f7;
+  color: #4fc3f7;
+}
+.btn.secondary:hover {
+  background: #4fc3f7;
+  color: #0a0a0a;
+}
